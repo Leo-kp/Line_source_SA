@@ -36,7 +36,7 @@ def create_rectangle_frac_mesh_v3(
         p4 = gmsh.model.occ.addPoint(r_start, z - height / 2, 0.0, 0.0) # Bot-Well
         
         p5 = gmsh.model.occ.addPoint(r_start, z, 0.0, 0.0)              # Intersection
-        p6 = gmsh.model.occ.addPoint(length,  z, 0.0, 0.0)              # Frac-Tip
+        p6 = gmsh.model.occ.addPoint(r_start + length,  z, 0.0, 0.0)              # Frac-Tip
         p7 = gmsh.model.occ.addPoint(r_end,   z, 0.0, 0.0)              # Far-Mid
         
         gmsh.model.occ.synchronize()

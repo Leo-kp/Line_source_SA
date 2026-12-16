@@ -2,9 +2,7 @@ Sensitivity Analysis for Line-Source infinite reservoir with STIMTEC example.
 results_v# folders are not to be erased: they contain SI and raw P(rw,t) results for analysis.
 
 
-V1617t is cardiac k(p) and s(p) [cardiac shaped] LHA oat sampling direct best picking
-V18 is a LHA oat sampling for direct best picking with k(p) and s(p) [inverted sigmoid]
-
+SA for k and s in fracture and matrix (leak-off)
 
 Sensitivity Analysis was performed on boostrapping strategy
 
